@@ -1,0 +1,8 @@
+{
+  "name": "JAC Motors Venezuela × Club Inter VIP",
+  "description": "Portal oficial de catálogo, cotización, expediente digital, estado de cuenta y administración para miembros Club Inter VIP en alianza con JAC Motors Venezuela (Corporación BEL).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

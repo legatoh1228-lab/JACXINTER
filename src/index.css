@@ -1,0 +1,559 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* JAC Motors Venezuela Executive Blue Palette */
+  --color-jac: #2898BA;
+  --color-jac-primary: #1B7FA1;
+  --color-jac-bright: #5CC4E0;
+  --color-jac-dark: #1E3E5C;
+  --color-jac-navy: #0A1628;
+  --color-jac-steel: #4B6E94;
+  --color-jac-soft: #EBF5FA;
+  --color-jac-ice: #C8DCE8;
+  --color-jac-gray: #4A6580;
+  --color-exec-gold: #C5A467;
+  --color-exec-gold-soft: #F7F2E7;
+  --color-whatsapp: #22C55E;
+
+  /* Brand Semantic Tokens -> JAC Corporate Blue */
+  --color-jac-red: #2898BA;
+  --color-on-jac-red: #FFFFFF;
+  --color-jac-red-container: #EBF5FA;
+  --color-on-jac-red-container: #154B63;
+
+  --color-inter-blue: #2898BA;
+  --color-on-inter-blue: #FFFFFF;
+  --color-inter-blue-container: #EBF5FA;
+  --color-on-inter-blue-container: #154B63;
+
+  --color-inter-cyan: #1B7FA1;
+  --color-on-inter-cyan: #FFFFFF;
+  --color-inter-cyan-container: #EBF5FA;
+  --color-on-inter-cyan-container: #154B63;
+
+  /* Clean Light Theme Surfaces */
+  --color-surface: #FFFFFF;
+  --color-surface-low: #F1F5FA;
+  --color-surface-container: #E4EDF5;
+  --color-surface-container-high: #D3E1EE;
+
+  /* Typography & Neutral Borders */
+  --color-on-surface: #0D1B2A;
+  --color-on-surface-variant: #4A6580;
+
+  --color-outline: #C8DCE8;
+  --color-outline-variant: #E2ECF4;
+
+  /* Semantic Status Colors */
+  --color-success: #16A34A;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --color-error: #DC2626;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FEE2E2;
+  --color-on-error-container: #7F1D1D;
+
+  /* Typography Families (Inter primary + Barlow Condensed hero) */
+  --font-display: "Inter", system-ui, -apple-system, sans-serif;
+  --font-headline: "Inter", system-ui, -apple-system, sans-serif;
+  --font-title: "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-label: "Inter", system-ui, -apple-system, sans-serif;
+  --font-condensed: "Barlow Condensed", "Inter", sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+
+  /* Type Scale */
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 42px;
+  --text-display-lg--letter-spacing: -0.025em;
+  --text-display-lg--font-weight: 800;
+
+  --text-display-lg-mobile: 26px;
+  --text-display-lg-mobile--line-height: 32px;
+  --text-display-lg-mobile--letter-spacing: -0.025em;
+  --text-display-lg-mobile--font-weight: 800;
+
+  --text-headline-lg: 30px;
+  --text-headline-lg--line-height: 36px;
+  --text-headline-lg--letter-spacing: -0.025em;
+  --text-headline-lg--font-weight: 800;
+
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.015em;
+  --text-headline-md--font-weight: 700;
+
+  --text-headline-sm: 18px;
+  --text-headline-sm--line-height: 24px;
+  --text-headline-sm--letter-spacing: -0.01em;
+  --text-headline-sm--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.01em;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.015em;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.025em;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0px;
+  --text-mono-md--font-weight: 500;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0px;
+  --text-mono-sm--font-weight: 500;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}
+
+/* Custom JAC Motors Blue Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e4edf5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2898BA;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1B7FA1;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+/* JAC Motors Venezuela Executive Atmospheric Showroom Canvas (Light Mode) */
+.jac-atmosphere-bg {
+  background-color: #f1f5fa;
+  background-image:
+    radial-gradient(ellipse 68% 40% at 6% 2%, rgba(40, 152, 186, 0.12) 0%, transparent 62%),
+    radial-gradient(ellipse 52% 36% at 96% 18%, rgba(30, 62, 92, 0.09) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 40% at 50% 98%, rgba(40, 152, 186, 0.06) 0%, transparent 65%),
+    linear-gradient(180deg, #f5f8fc 0%, #eaf1f8 100%);
+}
+
+.jac-exec-hairline {
+  border-color: rgba(13, 27, 42, 0.09);
+}
+
+@keyframes jacFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.jac-fade-up {
+  animation: jacFadeUp 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.jac-card-stage {
+  background: radial-gradient(ellipse 82% 74% at 50% 44%, #ffffff 0%, #f1f6fb 72%, #e3edf6 100%);
+}
+
+.jac-spotlight-dark {
+  background-color: #0a1628;
+  background-image:
+    radial-gradient(circle at 12% 16%, rgba(40, 152, 186, 0.30) 0%, transparent 48%),
+    radial-gradient(circle at 88% 84%, rgba(92, 196, 224, 0.16) 0%, transparent 46%),
+    linear-gradient(140deg, #081220 0%, #112740 54%, #091525 100%);
+}
+
+/* Executive Subtle Animations & Metallic Gold Hairline */
+@keyframes jacFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.jac-fade-up {
+  animation: jacFadeUp 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.jac-gold-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(197, 164, 103, 0.65) 35%,
+    rgba(92, 196, 224, 0.7) 65%,
+    transparent 100%
+  );
+}
+
+@page {
+  size: letter portrait;
+  margin: 12mm;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    page-break-after: always;
+  }
+  .print-sheet:last-child {
+    page-break-after: auto;
+  }
+}
+
+/* ============================================================================
+   JAC Motors Dark Mode Theme (Deep Oceanic Navy & Luminous JAC Cyan)
+   Zero white-on-white surfaces, clean dark blue elevation, crisp typography.
+   ============================================================================ */
+@media screen {
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html.dark body {
+    background-color: #07101b;
+    color: #eef5fb;
+  }
+
+  html.dark ::-webkit-scrollbar-track {
+    background: #0c1826;
+  }
+
+  html.dark ::-webkit-scrollbar-thumb {
+    background: #236f8d;
+  }
+
+  html.dark ::-webkit-scrollbar-thumb:hover {
+    background: #2898ba;
+  }
+
+  html.dark select,
+  html.dark select option,
+  html.dark select optgroup {
+    background-color: #112134;
+    color: #eef5fb;
+  }
+
+  html.dark .jac-atmosphere-bg {
+    background-color: #07101b;
+    background-image:
+      radial-gradient(ellipse 68% 42% at 8% 4%, rgba(40, 152, 186, 0.19) 0%, transparent 62%),
+      radial-gradient(ellipse 52% 38% at 94% 24%, rgba(59, 130, 196, 0.13) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 45% at 50% 96%, rgba(27, 127, 161, 0.14) 0%, transparent 65%),
+      linear-gradient(180deg, #07101b 0%, #091524 100%);
+  }
+
+  /* Keep studio vehicle white-background stages bright & clean when needed */
+  html.dark .jac-card-stage {
+    background: radial-gradient(ellipse 84% 76% at 50% 45%, #ffffff 0%, #eef4f9 78%, #dfe9f2 100%);
+  }
+
+  /* ---------- Primary Elevated Cards (White -> Deep JAC Navy #0e1c2e) ---------- */
+  html.dark :where(
+    .bg-white,
+    .bg-white\/95,
+    .bg-white\/90,
+    .bg-white\/85,
+    .bg-white\/80
+  ):not([class*="dark:bg-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    background-color: #0e1c2e !important;
+  }
+
+  /* ---------- Recessed / Secondary Surfaces (#f4f7fa, #f8fafc, #f9fafb, etc.) ---------- */
+  html.dark :where(
+    .bg-\[\#f4f5f7\],
+    .bg-\[\#f9fafb\],
+    .bg-\[\#f8fafc\],
+    .bg-\[\#f7f8fa\],
+    .bg-\[\#f4f7fa\],
+    .bg-\[\#f4f6f8\],
+    .bg-\[\#f2f5f8\],
+    .bg-\[\#f2f4f7\],
+    .bg-\[\#f4f4f2\],
+    .bg-gray-50,
+    .bg-gray-50\/90,
+    .bg-gray-50\/70,
+    .bg-gray-50\/60,
+    .bg-gray-50\/40,
+    .bg-zinc-50,
+    .bg-slate-50
+  ):not([class*="dark:bg-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    background-color: #14253b !important;
+  }
+
+  /* ---------- Tertiary Pills / Control Trays (gray-100, slate-100) ---------- */
+  html.dark :where(
+    .bg-gray-100,
+    .bg-gray-100\/80,
+    .bg-zinc-100,
+    .bg-slate-100,
+    .bg-slate-100\/95,
+    .bg-\[\#DEDFE3\],
+    .bg-\[\#D5D7DC\]
+  ):not([class*="dark:bg-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    background-color: #1a304a !important;
+  }
+
+  /* ---------- Hover & Focus States (CRITICAL: never flash white in dark mode!) ---------- */
+  html.dark :where(
+    .hover\:bg-gray-50,
+    .hover\:bg-gray-50\/90,
+    .hover\:bg-gray-50\/70,
+    .hover\:bg-gray-50\/60,
+    .hover\:bg-gray-100,
+    .hover\:bg-gray-200,
+    .hover\:bg-gray-200\/70,
+    .hover\:bg-white,
+    .hover\:bg-\[\#D5D7DC\]
+  ):not([class*="dark:hover:bg-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light):hover {
+    background-color: #1f3958 !important;
+  }
+
+  html.dark :where(.focus\:bg-white):not([class*="dark:focus:bg-"]):not(.print-sheet):not(.print-sheet *):focus {
+    background-color: #172d47 !important;
+  }
+
+  /* ---------- Semantic Soft Containers ---------- */
+  html.dark :where(
+    .bg-\[\#E6F4F8\],
+    .bg-\[\#E6F4F8\]\/95,
+    .bg-\[\#e6f4f8\],
+    .bg-sky-50,
+    .bg-cyan-50,
+    .bg-blue-50
+  ):not([class*="dark:bg-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    background-color: rgba(40, 152, 186, 0.18) !important;
+  }
+
+  html.dark :where(
+    .bg-\[\#F7F2E7\],
+    .bg-\[\#F7F2E7\]\/85
+  ):not([class*="dark:bg-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    background-color: rgba(197, 164, 103, 0.16) !important;
+  }
+
+  html.dark :where(
+    .bg-emerald-50,
+    .bg-emerald-50\/95,
+    .bg-green-50
+  ):not([class*="dark:bg-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    background-color: rgba(16, 185, 129, 0.16) !important;
+  }
+
+  html.dark :where(.bg-red-50):not([class*="dark:bg-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    background-color: rgba(239, 68, 68, 0.16) !important;
+  }
+
+  html.dark :where(.bg-amber-50, .bg-yellow-50):not([class*="dark:bg-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    background-color: rgba(245, 158, 11, 0.16) !important;
+  }
+
+  /* ---------- Typography Hierarchy (High Contrast on Navy Surfaces) ---------- */
+  html.dark :where(
+    .text-\[\#11181C\],
+    .text-gray-900,
+    .text-gray-800,
+    .text-zinc-900,
+    .text-zinc-800,
+    .text-slate-900,
+    .text-slate-800
+  ):not([class*="dark:text-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    color: #eef5fb !important;
+  }
+
+  html.dark :where(
+    .text-gray-700,
+    .text-gray-600,
+    .text-zinc-700,
+    .text-zinc-600,
+    .text-slate-700,
+    .text-slate-600,
+    .text-\[\#374151\],
+    .text-\[\#4E6C8B\]
+  ):not([class*="dark:text-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    color: #bfd3e6 !important;
+  }
+
+  html.dark :where(
+    .text-gray-500,
+    .text-gray-400,
+    .text-zinc-500,
+    .text-zinc-400,
+    .text-slate-500,
+    .text-slate-400
+  ):not([class*="dark:text-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    color: #8ba6c0 !important;
+  }
+
+  html.dark :where(
+    .text-\[\#1B4E63\],
+    .text-\[\#2F4E6E\],
+    .text-\[\#2086A4\],
+    .text-\[\#4F759E\]
+  ):not([class*="dark:text-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    color: #67d4f2 !important;
+  }
+
+  html.dark :where(.text-\[\#7A5D28\]):not([class*="dark:text-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    color: #e6cc96 !important;
+  }
+
+  html.dark :where(
+    .text-emerald-800,
+    .text-emerald-700,
+    .text-emerald-600,
+    .text-green-800,
+    .text-green-700
+  ):not([class*="dark:text-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    color: #4ade80 !important;
+  }
+
+  html.dark :where(.text-red-700, .text-red-800):not([class*="dark:text-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    color: #fca5a5 !important;
+  }
+
+  html.dark :where(.text-amber-800, .text-amber-700):not([class*="dark:text-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    color: #fcd34d !important;
+  }
+
+  html.dark :where(.text-blue-700, .text-blue-800, .text-sky-700):not([class*="dark:text-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    color: #7dd3fc !important;
+  }
+
+  html.dark :where(.hover\:text-gray-800, .hover\:text-gray-700, .hover\:text-\[\#11181C\]):not([class*="dark:hover:text-"]):not(.print-sheet):not(.print-sheet *):hover {
+    color: #ffffff !important;
+  }
+
+  /* ---------- Borders & Dividers (Include All Opacity Variants) ---------- */
+  html.dark :where(
+    .border-gray-100,
+    .border-gray-50,
+    .border-zinc-100,
+    .border-slate-100,
+    .border-slate-950\/\[0\.07\],
+    .border-slate-950\/\[0\.08\]
+  ):not([class*="dark:border-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    border-color: #1b3048 !important;
+  }
+
+  html.dark :where(
+    .border-white,
+    .border-gray-200,
+    .border-gray-200\/80,
+    .border-gray-200\/75,
+    .border-gray-200\/70,
+    .border-zinc-200,
+    .border-slate-200,
+    .border-\[\#CBCED4\],
+    .border-\[\#D4D8DD\]
+  ):not([class*="dark:border-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    border-color: #233c59 !important;
+  }
+
+  html.dark :where(
+    .border-gray-300,
+    .border-gray-300\/90
+  ):not([class*="dark:border-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    border-color: #2f4f73 !important;
+  }
+
+  html.dark :where(.border-emerald-200, .border-emerald-200\/80):not([class*="dark:border-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    border-color: rgba(52, 211, 153, 0.35) !important;
+  }
+
+  html.dark :where(.border-red-200):not([class*="dark:border-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    border-color: rgba(248, 113, 113, 0.35) !important;
+  }
+
+  html.dark :where(.border-amber-200):not([class*="dark:border-"]):not(.print-sheet):not(.print-sheet *):not(.dark-keep-light) {
+    border-color: rgba(251, 191, 36, 0.35) !important;
+  }
+
+  html.dark :where(
+    .divide-gray-50,
+    .divide-gray-100,
+    .divide-gray-200,
+    .divide-gray-200\/60,
+    .divide-gray-200\/70
+  ) > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1c324a !important;
+  }
+
+  /* Ring offset for color swatches & focus rings in dark mode */
+  html.dark :where(.ring-offset-2) {
+    --tw-ring-offset-color: #0e1c2e !important;
+  }
+
+  /* Ensure placeholder text stays legible in dark inputs */
+  html.dark input::placeholder,
+  html.dark textarea::placeholder {
+    color: #6b89a6;
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "users": [
+    {
+      "id": "adm-root",
+      "username": "admin",
+      "displayName": "Administrador JAC",
+      "email": "admin@jacvenezuela.com",
+      "department": "Dirección General",
+      "role": "superadmin",
+      "permissions": [
+        "catalog:view",
+        "catalog:edit",
+        "plans:view",
+        "plans:edit",
+        "config:edit",
+        "citas:manage",
+        "backup:manage",
+        "users:manage"
+      ],
+      "active": true,
+      "salt": "e9cbd21e9699bb1780c94b59d53f117a",
+      "passwordHash": "692884e73cd586a8cfed16a5321d738f12aa1b8984bcfe42e570208a2134c7c332c4ced9894de52453861e9c53b817eb69860c2966bf6f31bbe062a3edf35b77",
+      "createdAt": 1798384742877,
+      "updatedAt": 1798384742877,
+      "lastLoginAt": 1798386456191
+    }
+  ]
+}
